@@ -73,6 +73,7 @@ article, nav{
   margin: 0;
   background: -webkit-linear-gradient(#d21dff, #500b61);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
   -webkit-text-stroke: 2px #b61cdcdf;
 }
