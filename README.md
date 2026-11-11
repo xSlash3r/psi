@@ -1,2 +1,2 @@
-# uhhhh
-ufuhw
+# Projekt na psi
+gowno gowno
