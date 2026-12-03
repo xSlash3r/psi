@@ -8,7 +8,7 @@
 
 
 body{
-  background-image: url("tlo.png");
+  background-image: url("../img/tlo.png");
 }
 
 #listyitd{
@@ -23,6 +23,13 @@ body{
   gap: 10px;
   padding: 5px;
 
+}
+
+#search{
+  height: 40px;
+  border-radius: 0px;
+  padding-bottom: 15px;
+  border: none;
 }
 
 #homebutton{
