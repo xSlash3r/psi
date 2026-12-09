@@ -8,7 +8,10 @@
 
 
 body{
-  background-image: url("tlo.png");
+  background-image: url("../img/tlo.png");
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: baseline;
 }
 
 #listyitd{
@@ -134,7 +137,7 @@ input {
 input[type=text] {
   background-color: #f1f1f1;
   width: 260px;
-  height: 40px;
+  height: 35px;
 }
 input[type=submit] {
   background-color: #CC00FF;
