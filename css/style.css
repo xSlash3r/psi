@@ -22,7 +22,7 @@ body{
   background-image: linear-gradient(to right, #CC0033, #CC0099,#CC0033);
   gap: 10px;
   padding: 5px;
-
+  margin: 0 auto;
 }
 
 #homebutton{
@@ -163,8 +163,4 @@ input[type=submit] {
 
   background-color: #CC00FF !important;
   color: #ffffff;
-}
-
-#id{
-  color: white;
 }
