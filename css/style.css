@@ -17,7 +17,8 @@ body{
 #listyitd{
   position: sticky;
   display: inline-flex;
-  width: 100%;
+  flex-wrap: wrap;
+  width: 100vw;
   max-height: 40px;
   background-color: #CC0033;
   border-top: solid black 3px;
@@ -65,13 +66,14 @@ main{
   margin: auto;
 }
 article, nav{
-  background-color: rgba(0, 0, 0, 0.748);
+  background-color: rgba(31, 31, 31, 0.626);
+  border: solid #000000 2px;
 }
 
 article{
   width: 700vw;
   height: auto;
-  color: white;
+  color: rgb(220, 220, 220);
 }
 
 #title{
