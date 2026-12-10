@@ -134,7 +134,8 @@ article{
 
 .autocomplete {
   position: relative;
-  display: inline-block;
+  display: inline-flex;
+  flex-wrap: nowrap;
 }
 input {
   background-color: #f1f1f1;
