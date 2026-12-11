@@ -3,9 +3,72 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kuchnia</title>
-</head>
-<body>
+    <link rel="stylesheet" href="../css/style.css"/>
     
+    <title>Historia i kultura Łodzi</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1 id="title">Dzieje Łodzi</h1> 
+    </header>
+    <div id="listyitd">
+
+        <button id="homebutton"><a href="index.html">🏠︎</a></button>
+
+        <form autocomplete="off" action="/action_page.php">
+            <div class="autocomplete" style="width:300px;">
+                <input id="myInput" type="text" name="myCountry" placeholder="Szukaj">
+                <input type="submit" value="🔍︎">
+            </div>
+            
+        </form>
+
+        <div id="listy">
+            <div class="dropdown">
+                <button class="dropbtn">Historia</button>
+                <div class="dropdown-content">
+                    <a href="wazne_osoby.html" target="_blank">Ważne osoby</a>
+                    <a href="przemysl.html"target="_blank">Przemysł</a>
+                    <a href="migracje.html"target="_blank">Migracja</a>
+                    <a href="miejsca.html"target="_blank">Miejsca historyczne</a>
+                    <a href="architektura.html"target="_blank">Architektura</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <button class="dropbtn">Kultura</button>
+                <div class="dropdown-content">
+                    <a href="tradycje.html"target="_blank">Tradycje</a>
+                    <a href="kuchnia.html"target="_blank">Kuchnia</a>
+                    <a href="gwara.html"target="_blank">Gwara</a>
+                    <a href="festiwale.html"target="_blank">Festiwale</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <button class="dropbtn">Inne</button>
+                <div class="dropdown-content">
+                    <a href="ciekawostki.html"target="_blank">Ciekawostki</a>
+                    <a href="legendy.html"target="_blank">Legendy</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <article>
+            <h1>Witamy na stronie poświęconej historii i kulturze Łodzi</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam auctor, nisl eget ultricies aliquet, nunc nisl aliquet nunc, vitae aliquet nunc nisl eget nunc. Nullam auctor, nisl eget ultricies aliquet, nunc nisl aliquet nunc, vitae aliquet nunc nisl eget nunc.</p>
+        </article>
+        <nav>
+        
+        </nav>
+    </main>
+<script src="../js/searchbar.js"></script>
+<script src="../js/listy.js"></script>    
 </body>
 </html>
