@@ -74,6 +74,16 @@ article{
   width: 700vw;
   height: auto;
   color: rgb(220, 220, 220);
+  margin: 20px;
+  padding: 20px;
+}
+
+nav{
+  width: 200vw;
+  height: auto;
+  color: rgb(220, 220, 220);
+  margin: 20px;
+  padding: 20px;
 }
 
 #title{
@@ -95,13 +105,13 @@ article{
   background-color: #CC0099;
   color: white;
   padding: 10px;
-  font-size: 16px;
-  font-weight: 600;
+  font-size: 15px;
+  font-weight: 500;
   border-right: #CC33CC solid 2px;
   border-left: #CC33CC solid 2px;
   border-top: none;
   border-bottom: none;
-  max-height: 40px;
+  height: 38px;
   width: 100px;
 }
 
@@ -138,6 +148,7 @@ article{
   position: relative;
   display: inline-flex;
   flex-wrap: nowrap;
+  height: 35px;
 }
 input {
   background-color: #f1f1f1;
@@ -151,6 +162,7 @@ input[type=text] {
 input[type=submit] {
   background-color: #CC00FF;
   color: #fff;
+  height: 35px;
 }
 .autocomplete-items {
   position: absolute;
@@ -172,7 +184,6 @@ input[type=submit] {
   background-color: #e9e9e9;
 }
 .autocomplete-active {
-
   background-color: #CC00FF !important;
   color: #ffffff;
 }
