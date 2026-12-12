@@ -86,6 +86,7 @@ nav{
   padding: 20px;
   display: inline-flex;
   flex-direction: column;
+  text-align: center;
 }
 
 .news{
