@@ -1,4 +1,16 @@
-var nawigacja = ["architektura","ciekawostki","festiwale","gwara","kuchnia","legendy","miejsca","migracje","przemysl","tradycje","wazne_osoby"];autocomplete(document.getElementById("myInput"), nawigacja);
+var nawigacja = ["architektura","ciekawostki","festiwale","gwara","kuchnia","legendy","miejsca","migracje","przemysl","tradycje","wazne_osoby","kultura"];
+autocomplete(document.getElementById("wpisane"), nawigacja);
+const form = document.getElementById("searchbar");
+
+form.addEventListener("submit", function (e) {
+    const value = document.getElementById("wpisane").value.trim().toLowerCase();
+
+  if (nawigacja.includes(value)) {
+    form.action = value + ".html";
+  } 
+}
+)
+
 function autocomplete(inp, arr) {
   /*the autocomplete function takes two arguments,
   the text field element and an array of possible autocompleted values:*/

@@ -172,6 +172,7 @@ marquee{
   display: inline-flex;
   flex-wrap: nowrap;
   height: 35px;
+  width: 300px;
 }
 input {
   background-color: #f1f1f1;
