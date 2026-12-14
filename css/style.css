@@ -63,9 +63,10 @@ main{
   gap: 40px;
   justify-content: end;
   max-width: 90%;
-  margin: auto;
+  margin: 0 auto;
+  position: relative;
 }
-article, nav{
+article, nav, footer{
   background-color: rgba(31, 31, 31, 0.626);
   border: solid #000000 2px;
 }
@@ -210,4 +211,15 @@ input[type=submit] {
 .autocomplete-active {
   background-color: #CC00FF !important;
   color: #ffffff;
+}
+
+footer{
+  width: 100%;
+  height: auto;
+  color: rgb(220, 220, 220);
+  margin: 0 auto;
+  padding: 20px;
+  position: absolute;
+  bottom: 0;
+  text-align: center;
 }
